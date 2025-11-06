@@ -1,0 +1,7 @@
+1 create context.js file   --> in file import  createContext;
+2 then define one variable/const and export ---> export const counterContext = createContext(0)  
+3 in app.js import counterContext
+4 then all app.jsx is wrapp by <counterContext.provider></counterContext.provider>
+5 in wrraped component pass value which is require on othercomponent pass <counterContext.provider value={count}>
+6 where you want there you import counterContext
+7 and define one constant in that ->> const counter = useContext(counterContext)
